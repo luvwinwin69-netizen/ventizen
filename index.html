@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zen Impact — Venti</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Quicksand:wght@400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f0faf4;
+      --accent: #9ed9c5;
+      --light: #ffffff;
+      --text: #2f3e3a;
+      --card: #f9fefb;
+      --shadow: rgba(0,0,0,0.1);
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Quicksand', sans-serif;
+      line-height:1.7;
+    }
+    header {
+      background: var(--accent);
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px var(--shadow);
+    }
+    header h1 {
+      font-family: 'Sacramento', cursive;
+      color: var(--light);
+      font-size: 3rem;
+    }
+
+    /* Grid layout */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 3px 10px var(--shadow);
+      text-align: center;
+      position: relative;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      margin-bottom: 15px;
+    }
+    p { margin-bottom: 15px; }
+    .card img, .card video {
+      border-radius: 12px;
+      margin-top: 10px;
+      max-width: 90%;
+    }
+
+    /* Stickers */
+    .sticker {
+      width: 65px;
+      position: absolute;
+      pointer-events: none;
+    }
+    .s1 { top: -20px; right: -20px; }
+    .s2 { bottom: -25px; left: -25px; }
+    .s3 { top: -25px; left: -25px; }
+    .s4 { bottom: -25px; right: -25px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: var(--accent);
+      color: var(--light);
+      font-family: 'Sacramento', cursive;
+      font-size: 1.3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Venti — Windborne Bard</h1>
+  </header>
+
+  <div class="grid">
+
+    <!-- Profile -->
+    <div class="card">
+      <h2>🌿 Profile</h2>
+      <p>Venti is a free-spirited bard from Mondstadt. Carefree and mischievous, he wanders with his lyre and sings songs of freedom. Secretly, he is Barbatos — the Anemo Archon and god of Mondstadt.</p>
+      <img src="https://static.wikia.nocookie.net/gensin-impact/images/f/f1/Character_Venti_Card.png" alt="Venti profile art">
+      <img class="sticker s1" src="https://i.imgur.com/Z8a0L8k.png" alt="leaf sticker">
+    </div>
+
+    <!-- Lore -->
+    <div class="card">
+      <h2>📖 Lore</h2>
+      <p>Long ago, Venti fought beside a nameless bard to free Mondstadt from tyranny. After the bard perished, Venti took on his form to honor him. As Barbatos, he shaped Mondstadt into a land where the wind carries songs of freedom.</p>
+      <p>Despite his divine nature, he prefers to drink dandelion wine, sing poems, and gently guide mortals without ruling over them directly.</p>
+      <img src="https://static.wikia.nocookie.net/gensin-impact/images/e/e5/Character_Venti_Splash_Art.png" alt="Venti splash art">
+      <img class="sticker s2" src="https://i.imgur.com/pBxnYVp.png" alt="star sticker">
+    </div>
+
+    <!-- Abilities -->
+    <div class="card">
+      <h2>🎶 Abilities</h2>
+      <p><strong>Vision:</strong> Anemo • <strong>Weapon:</strong> Bow</p>
+      <p><strong>Skyward Sonnet:</strong> Summons winds to launch foes.  
+      <strong>Wind’s Grand Ode:</strong> Creates a stormeye pulling enemies inward.  
+      <strong>Passive:</strong> Reduces gliding stamina for the team.</p>
+      <img src="https://media.tenor.com/Ke_RvDfSu9oAAAAC/venti-genshin-impact.gif" alt="Venti skill gif">
+      <img class="sticker s3" src="https://i.imgur.com/zK2oD3w.png" alt="leaf doodle">
+    </div>
+
+    <!-- Relationships -->
+    <div class="card">
+      <h2>🤝 Relationships</h2>
+      <p><strong>Traveler:</strong> A close ally, Venti guides them with riddles and songs, offering wisdom in playful tones.</p>
+      <p><strong>Dvalin:</strong> The Dragon of the East, whom Venti freed from corruption with the Traveler’s aid. Their bond runs deep.</p>
+      <p><strong>Mondstadt:</strong> He is beloved by the people, protecting them without enforcing strict rule, embodying true freedom.</p>
+      <img src="https://i.redd.it/2ln99m7qz7o51.png" alt="Venti and Dvalin fanart">
+      <img class="sticker s4" src="https://i.imgur.com/0bYg0XD.png" alt="music note sticker">
+    </div>
+
+  </div>
+
+  <footer>
+    Made with 💚 in Mondstadt • Zen Impact
+  </footer>
+
+</body>
+</html>
